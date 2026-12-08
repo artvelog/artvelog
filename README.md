@@ -14,7 +14,7 @@
   <a href="https://codepen.io/artvelog" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Codepen&logo=codepen&label=&color=000000&logoColor=white&labelColor=&style=flat" height="25" alt="codepen logo"  />
   </a>
-  <a href="mailto:emre.ertan.tv@mail.com" target="_blank">
+  <a href="mailto:emre.ertan.tv@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=flat" height="25" alt="gmail logo"  />
   </a>
   <a href="https://discordapp.com/users/656944991666700310" target="_blank">
